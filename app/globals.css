@@ -1,0 +1,124 @@
+/* BolaGelap - Global Styles */
+/* Using Bootstrap 5.3.6 - No Tailwind */
+
+/* Custom Colors */
+:root {
+  --bg-primary: #0d6efd;
+  --bg-dark: #212529;
+  --text-light: #f8f9fa;
+}
+
+/* Body Styles */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+/* Navbar Custom Styles */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+/* Card Styles */
+.card {
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Match Card Styles */
+.match-card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.match-card .team {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.match-card .score {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #212529;
+}
+
+.match-card .time {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+/* League Card Styles */
+.league-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.league-card .league-logo {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.league-card .league-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Live Match Badge */
+.badge-live {
+  background-color: #dc3545;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Footer Styles */
+footer {
+  background-color: #212529;
+  color: #f8f9fa;
+  padding: 30px 0;
+  margin-top: 50px;
+}
+
+/* Loading Spinner */
+.spinner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #212529;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .match-card .score {
+    font-size: 1.2rem;
+  }
+  
+  .league-card {
+    padding: 15px;
+  }
+}
